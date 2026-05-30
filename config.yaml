@@ -1,0 +1,76 @@
+# ============================================================
+# Geospatial Analysis — Master Configuration
+# All tunable parameters live here. No magic numbers in code.
+# ============================================================
+
+# ---- Opportunity Index Weights (must sum to 1.0) -----------
+opportunity_index:
+  weights:
+    tam_share:        0.35
+    demand_density:   0.25
+    competition_gap:  0.20
+    growth_trend:     0.15
+    accessibility:    0.05
+  scale_factor: 100          # Multiply 0-1 score to 0-100
+  gap_threshold: 60          # Default OI score to flag as a gap
+  gap_radius_km: 100         # Min km from existing location to flag gap
+  top_n_default: 10          # Default number of expansion candidates
+  capture_rate: 0.03         # Estimated TAM capture rate for revenue uplift
+
+# ---- Cluster Detection (DBSCAN) ----------------------------
+clustering:
+  eps_km: 50                 # Neighbourhood radius in km
+  min_samples: 10            # Min transactions to form a core point
+  algorithm: ball_tree
+  metric: haversine
+
+# ---- Synthetic Data ----------------------------------------
+synthetic:
+  random_state: 42
+  n_sales: 5000
+  n_locations: 50
+  n_regions: 50
+  date_start: "2023-01-01"
+  date_end:   "2024-12-31"
+
+# ---- Color Palette -----------------------------------------
+colors:
+  revenue_choropleth_low:  "#FFFBEB"
+  revenue_choropleth_high: "#B45309"
+  oi_choropleth_low:       "#EFF6FF"
+  oi_choropleth_high:      "#1E3A8A"
+  gap_fill:                "#DC2626"
+  gap_fill_opacity:        0.70
+  existing_location:       "#0D9488"
+  competitor_marker:       "#6B7280"
+  cluster_palette:         "tab10"
+
+# ---- Map Defaults ------------------------------------------
+map:
+  default_zoom: 4
+  center_lat: 20.0
+  center_lon: 0.0
+  tile_provider: "OpenStreetMap"   # offline-friendly, no API key
+
+# ---- Data Quality ------------------------------------------
+quality:
+  max_missing_revenue_pct: 0.05   # Warn if > 5% revenue nulls
+  lat_range: [-90, 90]
+  lon_range: [-180, 180]
+  quality_report_path: "data/processed/quality_report.csv"
+
+# ---- Paths -------------------------------------------------
+paths:
+  raw_data:       "data/raw"
+  processed_data: "data/processed"
+  synthetic_data: "data/synthetic"
+  reports_output: "data/reports"
+  sales_file:     "sales_data.csv"
+  locations_file: "locations.csv"
+  market_file:    "market_potential.csv"
+
+# ---- Export ------------------------------------------------
+export:
+  pdf_dpi: 300
+  html_template: "src/report_template.html"
+  report_filename_prefix: "geospatial_report"

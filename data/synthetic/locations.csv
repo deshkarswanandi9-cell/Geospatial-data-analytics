@@ -1,0 +1,51 @@
+location_id,name,lat,lon,city,region,country,type,opened_date,monthly_capacity,headcount
+LOC-0001,London Branch 1,52.274041,-0.341329,London,England,GB,store,2021-12-21,323423,168
+LOC-0002,Tokyo Hub 2,34.821665,139.449445,Tokyo,Kanto,JP,partner,2020-03-03,1729406,23
+LOC-0003,London Store 3,51.193678,0.01873,London,England,GB,warehouse,2020-05-08,1119071,164
+LOC-0004,Jakarta Office 4,-5.177904,106.389548,Jakarta,Southeast Asia,ID,partner,2019-01-28,1127570,77
+LOC-0005,Phoenix Office 5,32.580606,-112.465585,Phoenix,Arizona,US,warehouse,2018-10-14,870607,429
+LOC-0006,London Hub 6,51.576963,1.155476,London,England,GB,office,2018-05-02,1327574,140
+LOC-0007,Paris Branch 7,48.345609,2.996491,Paris,Île-de-France,FR,warehouse,2018-08-27,1681698,100
+LOC-0008,Beijing Store 8,40.247709,116.982007,Beijing,Beijing,CN,partner,2023-06-10,1627636,94
+LOC-0009,Shanghai Branch 9,31.375095,120.991782,Shanghai,Shanghai,CN,partner,2019-12-18,1740174,187
+LOC-0010,Beijing Centre 10,40.475859,116.144179,Beijing,Beijing,CN,office,2021-11-20,1349506,131
+LOC-0011,Beijing Centre 11,39.463784,116.468199,Beijing,Beijing,CN,store,2020-07-22,1414289,367
+LOC-0012,London Branch 12,51.818779,-0.276757,London,England,GB,office,2022-08-13,1441346,494
+LOC-0013,Chicago Office 13,41.625799,-86.618842,Chicago,Illinois,US,partner,2019-01-23,1537689,171
+LOC-0014,Singapore Centre 14,1.471705,105.558284,Singapore,Singapore,SG,warehouse,2022-12-29,143280,360
+LOC-0015,Toronto Office 15,43.695317,-78.793103,Toronto,Ontario,CA,office,2018-04-07,1666241,227
+LOC-0016,Los Angeles Hub 16,33.916122,-117.788345,Los Angeles,California,US,office,2022-12-20,675390,412
+LOC-0017,Los Angeles Office 17,32.83836,-117.326971,Los Angeles,California,US,partner,2021-03-15,623404,245
+LOC-0018,Paris Store 18,49.582235,2.104944,Paris,Île-de-France,FR,store,2020-03-23,1759691,207
+LOC-0019,London Hub 19,50.882595,0.320642,London,England,GB,office,2020-03-21,866755,499
+LOC-0020,Tokyo Hub 20,35.738504,139.912562,Tokyo,Kanto,JP,partner,2021-06-18,1224365,263
+LOC-0021,Tokyo Centre 21,35.524978,139.602342,Tokyo,Kanto,JP,partner,2020-08-28,919889,196
+LOC-0022,Los Angeles Centre 22,34.313638,-118.238774,Los Angeles,California,US,store,2022-02-28,1336170,27
+LOC-0023,Mexico City Office 23,19.556201,-99.04507,Mexico City,CDMX,MX,warehouse,2022-03-17,109138,480
+LOC-0024,Ho Chi Minh Centre 24,11.479391,106.916099,Ho Chi Minh,Southeast Asia,VN,partner,2019-12-03,429405,244
+LOC-0025,Beijing Office 25,40.436748,116.241072,Beijing,Beijing,CN,office,2018-07-01,1735009,20
+LOC-0026,Singapore Hub 26,0.112892,104.564056,Singapore,Singapore,SG,store,2020-07-24,1475032,52
+LOC-0027,New York Centre 27,41.728199,-73.753117,New York,New York,US,office,2020-03-13,1396838,42
+LOC-0028,Bangkok Office 28,14.606619,100.315376,Bangkok,Southeast Asia,TH,partner,2020-04-29,1652230,71
+LOC-0029,Singapore Store 29,2.07951,104.069101,Singapore,Singapore,SG,office,2022-05-30,857458,295
+LOC-0030,London Office 30,51.347642,-0.543641,London,England,GB,partner,2019-08-11,1510827,458
+LOC-0031,Shanghai Office 31,31.40736,121.86418,Shanghai,Shanghai,CN,warehouse,2018-07-21,1126140,427
+LOC-0032,Phoenix Office 32,33.534571,-112.272428,Phoenix,Arizona,US,partner,2018-04-14,630930,182
+LOC-0033,Tokyo Store 33,35.506894,139.648461,Tokyo,Kanto,JP,warehouse,2019-05-06,1979390,226
+LOC-0034,New Delhi Centre 34,28.0869,77.347081,New Delhi,Delhi,IN,partner,2018-03-25,1930419,46
+LOC-0035,Paris Centre 35,48.439812,2.558582,Paris,Île-de-France,FR,store,2019-01-24,727350,307
+LOC-0036,New York Centre 36,40.787773,-74.3343,New York,New York,US,store,2020-02-29,480626,390
+LOC-0037,Lima Hub 37,-12.638716,-77.413707,Lima,Lima,PE,partner,2022-06-03,1584700,62
+LOC-0038,Shanghai Centre 38,31.164592,120.824572,Shanghai,Shanghai,CN,office,2019-12-12,190524,153
+LOC-0039,Shanghai Hub 39,31.193077,122.304535,Shanghai,Shanghai,CN,store,2018-06-11,1882423,286
+LOC-0040,Paris Branch 40,48.84339,1.692174,Paris,Île-de-France,FR,store,2020-12-23,107982,417
+LOC-0041,Sydney Store 41,-34.155709,151.28791,Sydney,New South Wales,AU,office,2022-10-23,147808,379
+LOC-0042,Los Angeles Office 42,33.922888,-118.624081,Los Angeles,California,US,store,2021-09-22,1718032,15
+LOC-0043,Chicago Store 43,41.627158,-87.647597,Chicago,Illinois,US,store,2023-01-25,1941737,58
+LOC-0044,Phoenix Branch 44,33.101298,-113.123214,Phoenix,Arizona,US,office,2022-01-31,909176,118
+LOC-0045,New Delhi Store 45,28.731923,77.165233,New Delhi,Delhi,IN,warehouse,2020-05-04,853577,479
+LOC-0046,Beijing Centre 46,40.48396,115.280929,Beijing,Beijing,CN,partner,2019-06-17,1630694,475
+LOC-0047,Beijing Hub 47,39.063578,116.150307,Beijing,Beijing,CN,partner,2021-02-13,902311,496
+LOC-0048,Ho Chi Minh Centre 48,10.713494,106.440081,Ho Chi Minh,Southeast Asia,VN,warehouse,2022-11-05,1912404,339
+LOC-0049,London Centre 49,52.115038,-0.736083,London,England,GB,warehouse,2021-07-12,1659719,197
+LOC-0050,Toronto Hub 50,43.886397,-79.098978,Toronto,Ontario,CA,partner,2019-01-19,1800785,18

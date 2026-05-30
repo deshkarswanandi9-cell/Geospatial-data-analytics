@@ -1,0 +1,40 @@
+# Geospatial Data Analysis — Dependencies
+# Compatible with Python 3.13+
+
+# Core data processing
+pandas>=2.2.3
+numpy>=2.0.0
+scipy>=1.14.0
+
+# Geospatial
+geopandas>=1.0.0
+shapely>=2.0.6
+pyproj>=3.7.0
+
+# Interactive mapping
+folium>=0.18.0
+branca>=0.8.0
+
+# Static mapping / visualization
+matplotlib>=3.9.0
+seaborn>=0.13.2
+
+# Clustering / ML
+scikit-learn>=1.5.0
+
+# Web dashboard
+streamlit>=1.40.0
+streamlit-folium>=0.23.0
+plotly>=5.24.0
+
+# Export
+reportlab>=4.2.5
+jinja2>=3.1.4
+openpyxl>=3.1.5
+Pillow>=11.0.0
+kaleido==0.2.1
+
+# Utilities
+pyyaml>=6.0.2
+tqdm>=4.67.0
+pyarrow>=18.0.0
